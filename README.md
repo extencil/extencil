@@ -1,16 +1,13 @@
-## Hi there 👋
+**I'm just a Brazilian who doesn't play soccer.**
 
-<!--
-**extencil/extencil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+*Where to find me:*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **extencil[at]haltman{dot}io**
+- **extencil[at]segfault{dot}net**
+- **extencil[at]proton{dot}thc{dot}org**
+
+---
+
+_If I don't reply to you in these emails, I'm dead_
