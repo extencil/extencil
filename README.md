@@ -1,13 +1,43 @@
-**I'm just a Brazilian who doesn't play soccer.**
 
----
+I'm extencil. Brazilian. Security researcher, infrastructure builder.
 
-*Where to find me:*
+## WHERE TO FIND ME
 
-- **extencil[at]haltman{dot}io**
-- **extencil[at]segfault{dot}net**
-- **extencil[at]proton{dot}thc{dot}org**
+- x/twitter: [x.com/extencil](https://x.com/extencil)
+- bluesky: [bsky.app/profile/extencil.me](https://bsky.app/profile/extencil.me)
+- mastodon: [mastodon.social/@extencil](https://mastodon.social/@extencil)
+- github: [github.com/extencil](https://github.com/extencil)
+- reddit: [reddit.com/user/extencil](https://reddit.com/user/extencil)
+- gitlab: [gitlab.com/extencil](https://gitlab.com/extencil)
+- telegram: [t.me/extencil](https://t.me/extencil)
+- youtube: [youtube.com/@extencil-thc](https://youtube.com/@extencil-thc)
+- email: `extencil@segfault.net` · `extencil@proton.thc.org`
 
----
+If I don't reply to you via emails, I'm dead
 
-_If I don't reply to you in these emails, I'm dead_
+## Featured Project
+
+A free mail forwarding service. Around 50 domains. No logs. No alias caps. No freemium theater. Unlicense, open source, auditable end to end. Phrack, team-teso/THC, eurocompton, antisec and others route aliases through it.
+
+- service: [mail.thc.org](https://mail.thc.org) (mirror: `reads.phrack.org`)
+
+## I ethically hacked
+- **2026, iq.thc.org** — [iq.thc.org](https://iq.thc.org/iq-thc-org-was-hacked-proof-of-concept) (Hall of Fame)
+- **2026, dns2tcp-gateway** — [ohmymex/dns2tcp-gateway](https://github.com/ohmymex/dns2tcp-gateway/commit/e22a5cf19e5b952112480a28ca045ca60051e2f4) (Hall of Fame)
+- **2025, Klarna** — [HackerOne Report](https://hackerone.com/extencil?type=user) (Hall of Fame)
+- **2024, NASA** — Confidential
+- **2024, Qualitor** — **[CVE-2024-44849](https://github.com/extencil/CVE-2024-44849)**
+- **2023, segfault.net** — [hackerschoice/segfault](https://github.com/hackerschoice/segfault/blob/274e150120490ad184e2e57561321e606be68cba/ChangeLog#L86) (Hall of Fame)
+- **2021, LinkedIn** — spam delivered through LinkedIn's own SMTP, Premium or not.
+- **2021, Brazilian Army enlistment portal** — session takeover on Gov.br-connected accounts. Password optional.
+- **2021, Enem / INEP** — source disclosure plus unauthenticated pivots against government-hosted apps, bypassing the expected proxy path.
+- **OpenBugBounty** quality badge for reports on 10+ named public sites.
+
+## WHAT I DO
+
+- network edge hardening
+- email infrastructure and alias flows — abuse surfaces, counter logic, policy
+- deployment and service reliability with predictable failure modes
+- defensive automation for public-facing systems
+- proxy and routing layers with explicit trust boundaries
+- developer tooling that cuts repetitive operator work
