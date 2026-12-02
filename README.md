@@ -1,1 +1,5 @@
-![](https://www.eurocompton.net/s.gif)
+<center>
+  
+![](s_compact.gif)
+
+</center>
